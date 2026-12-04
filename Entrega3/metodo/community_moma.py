@@ -218,7 +218,7 @@ def comprobar_base(
 
 def preparar_referencias_moma(referencias, com):
     """
-    Prepara las referencias pFBA individuales de cada organismo.
+    Prepara las referencias FBA individuales de cada organismo.
     Convierte los identificadores de reacción individuales a los identificadores correspondientes en la comunidad.
     """
 
